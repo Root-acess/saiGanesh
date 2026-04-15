@@ -1,0 +1,247 @@
+.rooms {
+  background: var(--color-cream);
+}
+
+.section-pad {
+  padding: var(--section-padding);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.section-header .section-subtitle {
+  margin: 0 auto;
+}
+
+/* Grid */
+.rooms__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Card */
+.room-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  position: relative;
+  border: 2px solid transparent;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.room-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+  border-color: var(--color-saffron);
+}
+
+.room-card--featured {
+  border-color: var(--color-saffron);
+  box-shadow: 0 8px 32px rgba(224, 123, 42, 0.15);
+}
+
+.room-card--unavailable {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Tag */
+.room-card__tag {
+  position: absolute;
+  top: -1px;
+  right: 1.25rem;
+  background: var(--color-saffron);
+  color: white;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.3rem 0.75rem;
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Header */
+.room-card__header {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.room-card__sharing {
+  display: flex;
+  justify-content: center;
+  gap: 0.3rem;
+  color: var(--color-saffron);
+  margin-bottom: 0.75rem;
+}
+
+.room-card__type {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--color-brown);
+  margin-bottom: 0.75rem;
+}
+
+.room-card__price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.15rem;
+  color: var(--color-saffron);
+}
+
+.room-card__amount {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.room-card__period {
+  font-size: 0.78rem;
+  color: var(--color-gray);
+  margin-left: 0.25rem;
+  white-space: nowrap;
+}
+
+/* Amenities */
+.room-card__amenities {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 1;
+  margin-bottom: 1.5rem;
+}
+
+.room-card__amenity {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  color: var(--color-charcoal);
+  line-height: 1.4;
+}
+
+.room-card__amenity svg {
+  color: var(--color-green);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* CTA */
+.room-card__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border: 2px solid var(--color-saffron);
+  color: var(--color-saffron);
+  padding: 0.7rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  margin-top: auto;
+}
+
+.room-card__cta:hover {
+  background: var(--color-saffron);
+  color: white;
+}
+
+.room-card__cta--featured {
+  background: var(--color-saffron);
+  color: white;
+}
+
+.room-card__cta--featured:hover {
+  background: var(--color-saffron-dark);
+  border-color: var(--color-saffron-dark);
+}
+
+.room-card__unavailable {
+  text-align: center;
+  padding: 0.7rem;
+  background: var(--color-gray-light);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  color: var(--color-gray);
+  font-weight: 500;
+  margin-top: auto;
+}
+
+/* Note */
+.rooms__note {
+  font-size: 0.82rem;
+  color: var(--color-gray);
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 2.5rem;
+}
+
+/* Inclusions banner */
+.rooms__inclusions {
+  background: var(--color-brown);
+  border-radius: var(--radius-lg);
+  padding: 2rem 2.5rem;
+  color: white;
+}
+
+.rooms__inclusions-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--color-saffron-light);
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.rooms__inclusions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem 2rem;
+}
+
+.rooms__inclusion-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.85);
+}
+
+.rooms__inclusion-item svg {
+  color: var(--color-saffron-light);
+  flex-shrink: 0;
+}
+
+@media (max-width: 1100px) {
+  .rooms__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .rooms__grid {
+    grid-template-columns: 1fr;
+  }
+  .rooms__inclusions-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .rooms__inclusions {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .rooms__inclusions-grid {
+    grid-template-columns: 1fr;
+  }
+}

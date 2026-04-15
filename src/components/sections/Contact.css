@@ -1,0 +1,164 @@
+.contact {
+  background: white;
+}
+
+.contact__layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+/* Cards */
+.contact__cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.contact__card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--color-cream);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  color: inherit;
+}
+
+.contact__card:hover {
+  border-color: var(--color-saffron);
+  box-shadow: var(--shadow-md);
+  background: white;
+}
+
+.contact__card--timing {
+  cursor: default;
+}
+
+.contact__card--timing:hover {
+  border-color: var(--color-gray-light);
+  box-shadow: none;
+  background: var(--color-cream);
+}
+
+.contact__card--whatsapp:hover {
+  border-color: #25d366;
+}
+
+.contact__card-icon {
+  width: 50px;
+  height: 50px;
+  background: var(--color-saffron);
+  color: white;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact__card-icon--whatsapp {
+  background: #25d366;
+}
+
+.contact__card-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--color-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.2rem;
+}
+
+.contact__card-value {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-brown);
+}
+
+/* CTA Box */
+.contact__cta-box {
+  background: linear-gradient(135deg, var(--color-brown) 0%, var(--color-brown-light) 100%);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  color: white;
+  position: sticky;
+  top: 6rem;
+}
+
+.contact__cta-title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.contact__cta-text {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.7;
+  margin-bottom: 1.75rem;
+}
+
+.contact__cta-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact__cta-actions .btn-primary {
+  justify-content: center;
+  background: var(--color-saffron);
+}
+
+.contact__wa-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #25d366;
+  color: white;
+  padding: 0.85rem 2rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.contact__wa-btn:hover {
+  background: #1da851;
+  transform: translateY(-2px);
+}
+
+.contact__trust {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.contact__trust span {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.6);
+}
+
+@media (max-width: 900px) {
+  .contact__layout {
+    grid-template-columns: 1fr;
+  }
+  .contact__cta-box {
+    position: static;
+  }
+}
+
+@media (max-width: 560px) {
+  .contact__cards {
+    grid-template-columns: 1fr;
+  }
+}

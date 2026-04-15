@@ -1,0 +1,160 @@
+.amenities {
+  background: white;
+}
+
+/* Parking Banner */
+.amenities__parking-banner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: linear-gradient(135deg, var(--color-brown) 0%, var(--color-brown-light) 100%);
+  border-radius: var(--radius-lg);
+  padding: 2rem 2.5rem;
+  margin-bottom: 3rem;
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+.amenities__parking-banner::before {
+  content: 'P';
+  position: absolute;
+  right: -1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-display);
+  font-size: 10rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.04);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.amenities__parking-icon {
+  background: var(--color-saffron);
+  border-radius: var(--radius-md);
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.amenities__parking-text h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.amenities__parking-text p {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+.amenities__parking-text strong {
+  color: var(--color-saffron-light);
+}
+
+.amenities__parking-badge {
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+  background: var(--color-saffron);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  padding: 0.3rem 0.8rem;
+  border-radius: 100px;
+}
+
+/* Grid */
+.amenities__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem;
+}
+
+/* Card */
+.amenity-card {
+  background: var(--color-cream);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.amenity-card:hover {
+  background: white;
+  border-color: var(--color-saffron);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.amenity-card__icon {
+  width: 56px;
+  height: 56px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  color: var(--color-saffron);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.amenity-card:hover .amenity-card__icon {
+  background: var(--color-saffron);
+  color: white;
+}
+
+.amenity-card__title {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--color-brown);
+  margin-bottom: 0.5rem;
+}
+
+.amenity-card__desc {
+  font-size: 0.82rem;
+  color: var(--color-gray);
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .amenities__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .amenities__parking-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.75rem;
+  }
+  .amenities__parking-text p {
+    max-width: 100%;
+  }
+  .amenities__parking-badge {
+    top: 1rem;
+    right: 1rem;
+  }
+  .amenities__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .amenities__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
